@@ -1,2 +1,52 @@
-# atlas
-Maps and navigation on open data: routes, transit, fuel prices, cameras, an AI companion. No ads, no account
+# Atlas
+
+<p align="center">
+<img src="5-place.png" width="31%" alt="">
+<img src="32-companion.png" width="31%" alt="">
+<img src="35-companion-black.png" width="31%" alt="">
+</p>
+
+Карты и навигация на открытых данных. Без рекламы, аккаунта и аналитики.
+
+## Что умеет
+
+- Маршруты на машине, пешком и на велосипеде, голос, полосы, ограничения скорости
+- Общественный транспорт с задержками
+- Заправки с ценами, зарядки, камеры на дорогах, погода
+- Панорамы улиц Panoramax прямо на телефоне
+- Слои: радар дождя, самолёты, железные дороги, тропы, лыжные трассы
+- Помощник на Gemini, Groq, OpenRouter, Mistral или xAI, ключ свой
+- Скачанные области карты открываются без сети
+- Дневник поездок зашифрован и не покидает телефон
+
+Ключи не обязательны. С ними добавляются пробки TomTom, спутник MapTiler, камеры Windy и Mapillary.
+
+## Откуда данные
+
+OpenFreeMap и OpenStreetMap (карта), Valhalla от FOSSGIS (маршруты), Photon и Nominatim (поиск), Transitous (транспорт), E-Control (цены на топливо в Австрии), Open-Meteo (погода), Panoramax (панорамы).
+
+## Чего пока нет
+
+Маршрутов без интернета и Android Auto.
+
+## Установка
+
+Скачай APK из [Releases](https://github.com/Vladislav290/atlas/releases/latest). Нужен Android 12 или новее.
+
+Новые версии приложение находит само и предлагает обновиться. Проверить вручную: долгое нажатие на значок, «Обновления». Перед установкой сверяются хэш файла и подпись.
+
+## Сборка
+
+Нужны JDK 21 и Android SDK 37.
+
+```sh
+./gradlew :app:assembleRelease
+```
+
+## Кто делал
+
+[Vladislav](https://github.com/Vladislav290): идея, решения по дизайну, проверка на телефонах. Код и тексты написаны вместе с Claude.
+
+## Лицензия
+
+Apache-2.0
