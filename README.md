@@ -1,9 +1,9 @@
 # Atlas
 
 <p align="center">
-<img src="5-place.png" width="31%" alt="">
-<img src="32-companion.png" width="31%" alt="">
-<img src="35-companion-black.png" width="31%" alt="">
+<img src="docs/5-place.png" width="31%" alt="">
+<img src="docs/32-companion.png" width="31%" alt="">
+<img src="docs/35-companion-black.png" width="31%" alt="">
 </p>
 
 Карты и навигация на открытых данных. Без рекламы, аккаунта и аналитики.
